@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "A validated Codex v2 desktop pet and self-repair toolkit for Pepper from the libre webcomic Pepper&Carrot."
 readme = "README.md"
 requires-python = ">=3.11"
-license = "MIT"
+license = { file = "LICENSE" }
 authors = [
   { name = "KanadeK", email = "121669563+KanadeK@users.noreply.github.com" },
 ]

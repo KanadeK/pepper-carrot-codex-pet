@@ -26,5 +26,5 @@ new state and gaze poses, chroma-key extraction, animation framing, and atlas
 assembly. It is released under CC BY 4.0; attribution must retain David
 Revoy's authorship of Pepper&Carrot and identify this adaptation.
 
-Repository code and documentation are MIT licensed unless a file states
-otherwise. The MIT license does not replace the CC BY 4.0 terms for artwork.
+Repository code and documentation are MITNC-1.0 licensed unless a file states
+otherwise. The MITNC-1.0 license does not replace the CC BY 4.0 terms for artwork.
